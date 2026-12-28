@@ -2,8 +2,6 @@
 
 A small Android app that changes the touch controls on OnePlus Nord Buds 4. You save your favourite setups as presets, then switch between them with one tap.
 
-I made it because changing one control in the official app took too many steps.
-
 <p align="center">
   <img src="docs/images/presets.png" alt="Saved presets" width="240">
   <img src="docs/images/controls.png" alt="Touch controls for one bud" width="240">
