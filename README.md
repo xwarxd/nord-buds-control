@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/images/icon.png" alt="Nord Buds Control icon" width="110">
+</p>
+
 # Nord Buds Control
 
 A small Android app that changes the touch controls on OnePlus Nord Buds 4. You save your favourite setups as presets, then switch between them with one tap.
